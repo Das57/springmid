@@ -1,0 +1,38 @@
+.user-card {
+    border: 1px solid #dddcdc; 
+    padding: 15px;
+    margin: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #ece7e7; 
+    border-radius: 8px;        
+  }
+  
+  .user-card__image {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;         
+    border-radius: 50%;
+    margin-bottom: 10px;
+  }
+  
+  .user-card__name {
+    font-size: 16px;
+    font-weight: bold;
+    margin: 5px 0;
+  }
+  
+  .user-card__age,
+  .user-card__email {
+    font-size: 14px;
+    margin: 2px 0;
+    color: #555;
+  }
+  
+  .error {
+    color: red;
+    font-size: 12px; 
+    margin-top: 3px;
+  }
+  
